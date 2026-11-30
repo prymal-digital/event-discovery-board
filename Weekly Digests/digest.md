@@ -1,67 +1,58 @@
-# Where to be this week — Mon 23–Sun 29 Nov 2026
+# Where to be this week — Mon 30 Nov–Sun 6 Dec 2026
 
-Barcelona has the biggest Saturday of the month: SOUNDIT in the bullring, then Drumcode at Poble Espanyol. Amsterdam has Shelter's 10-year weekend and Labyrinth at RADION. Belgium comes alive on Saturday.
+A quieter week, so treat it as field research. Amsterdam has the month's best daytime sober rave. In Barcelona, the best move is a conference, not a club.
 
 ## The 5 picks
 
-**Sat 28 Nov, 16:00** — SOUNDIT Plaza: Joy Orbison, Aurora Halal *(Barcelona)* — Score 8.9
-Daytime festival in the bullring. 1.2K going. [Source ↗](https://ra.co/events/2480242)
+**Sat 5 Dec, 11:30** — Ambrosia Ecstatic Rave *(Amsterdam)* — Score 8.7
+A daytime ecstatic rave in a real club, with 198 going: BCR's format at scale. Go and take notes. [Source ↗](https://ra.co/events/2587126)
 
-**Fri 27 Nov** — Overmono DJ Set *(Barcelona)* — Score 8.8
-RA Pick at Nitsa, a headliner in the right room. [Source ↗](https://ra.co/events/2560400)
+**Wed 2–Thu 3 Dec, 09:00** — Tech Spirit Barcelona 2026 *(Barcelona)* — Score 8.6
+Two days of founders, investors and AI talks at Llotja de Mar. Your one BCN networking move this week. [Source ↗](https://luma.com/techspirit26)
 
-**Fri 27 Nov** — Labyrinth Weekend *(Amsterdam)* — Score 8.7
-RA Pick: Luke Slater, Dasha Rush, I-RO, 23:00–09:00. [Source ↗](https://ra.co/events/2543202)
+**Fri 4–Sat 5 Dec, 22:00** — Amsterdub weekender by King Shiloh *(Amsterdam)* — Score 8.6
+RA Pick: two nights of sound-system culture built on community, not a headliner. [Source ↗](https://ra.co/events/2538617)
 
-**Sat 28 Nov, 13:00** — Jeff Mills at Thuishaven *(Amsterdam)* — Score 8.6
-Jeff Mills in a daytime slot is rare. [Source ↗](https://ra.co/events/2522805)
+**Sat 5 Dec, 23:59** — NOM pres. Nick Warren (Extended Set) *(Barcelona)* — Score 8.5
+A long progressive journey at Bikini, with 410 going. [Source ↗](https://ra.co/events/2584904)
 
-**Sat 28 Nov, 11:00** — BE FREE ecstatic rave *(Amsterdam)* — Score 8.4
-A daytime sober rave, the closest BCR comparable this week. Go and take notes. [Source ↗](https://hipsy.eu/event/245460-be-free-ecstatic-rave)
+**Sun 6 Dec, 15:00** — ZitStill LP Release *(Brussels)* — Score 8.5
+RA Pick: a small Sunday-afternoon release party at LEO, exactly the kind of room PRYMAL belongs in. [Source ↗](https://ra.co/events/2577155)
 
 ## Don't miss if you're in...
 
 **Barcelona**
-- Sat Adam Beyer pres. Drumcode Hivernacle — Poble Espanyol, 1.4K going (8.8)
-- Sat nthng + Lucient — LAUT, RA Pick (8.5)
-- Sat Nacar curated by Brunch Electronik w/ Âme — Luz de Gas (8.4)
-- Fri Hot Creations — Bikini (8.3)
-- Fri Steffi x Virginia — La Paloma (8.2)
-- Wed AI AFTER founders rooftop (7.8) · Thu ProductTank, 130 going (7.8) · Sat DevFest (7.8) · Thu Pitch, Please by TMC (7.6)
+- Sat Nacar × Brunch Electronik CLOSING (8.2) · Sat BORIS × SIROB (8.0) · Sat Keep Hush at La Nau (7.8)
+- Tue BCN FinTech × Barcinno (7.6) · Tue SaaS Founders (7.5) · Mon AI Engineers BCN (7.5) · Mon Sufi Music Night (7.4)
 
 **Amsterdam**
-- Fri Shelter 10 YEARS (8.5) · Sat M-High all night at Shelter (8.3)
-- Fri KrackFree 10 years at Melkweg, RA Pick (8.5)
-- Sat Rush Hour Store Crew all night at Skatecafe, RA Pick (8.5)
-- Fri Cacao Ecstatic Dance | B.Art at Odessa (8.2) · Sun Morning Dance + Potluck (8.0)
-- Wed AI-Native Engineering: coding agents, 215 signed up (8.0)
+- Sat Worakls, Het Sieraad (8.3) · Sat Mr. Scruff 6h, Doka (8.2) · Fri Sam Alfred all night, Shelter (8.2)
+- Fri Cacao Ecstatic Dance, Odessa (8.0) · Sun EDA live music, TOS (8.0) · Thu Founders Mesh (7.6)
 
 **Antwerp**
-- Sat Sven Väth (3h) — Ampere (8.4) · Sat Ellen Allien — Traum (8.0)
-- Tue Ecstatic Dance Antwerpen w/ Kareem Raïhani (7.8)
+- Sat Café d'Anvers Reunion, TRAUM (7.6) · Tue Ademcirkel breathwork (7.2)
 
 **Brussels**
-- Sat GEGEN — C12 (8.0) · Sat KI/KI 5 hours — Tour & Taxis (8.0) · Sat Kiosk x Kanal opening (8.0)
-- Sat Ecstatic Dance Brussels with live music (8.0)
+- Fri Encore Dub #7, Recyclart (8.0) · Sat Ecstatic Dance Brussels Glow edition (7.8)
 
 **Ghent**
-- Fri CLUSTER multi-venue festival (8.0) · Sat I Hate Models, 4h at Kompass (8.0)
+- Thu We The People Museumnacht, Charlatan, RA Pick (8.5)
 
 ## Hidden gems
-- Sat DIFFUSE REALITY: free community warehouse party, Barcelona (8.2)
-- Fri Common Ground Goodbye Party: last dance and dinner before the space closes, Amsterdam (8.0)
-- Sat 10 YRS STROOM Weekender at Botanique, Brussels (8.0)
-- Thu Winter cacao ceremony in the Buiksloterkerk, Amsterdam (7.4)
+- Tue Radwan Ghazi Moumneh & Frederic Oberland live, AB Club Brussels (8.5)
+- Thu nfs release party with brokenchord live, murmur Amsterdam (8.5)
+- Sat ECHOBOX 5.5 years, Skatecafe Amsterdam (8.5) · Sat Black Teeth Night, Funke Ghent (8.5)
+- Sat Floathouse Studio experimental club session, Barcelona (7.3)
 
 ## What I skipped
-City Hall BCN hard/bounce nights (big but off-brand), duplicate Supperclub listings, Meetup BCN yoga classes tagged as breathwork, and Leuven Tantric Dance XL (outside the cities).
+BCN hard techno (PRISM at INPUT, 416 going; BERLINA; City Hall): big but off-brand. Also commercial Supperclub nights in AMS, FACE 2 FACE at Flanders Expo, yoga classes tagged as "sound bath", and online-only webinars.
 
 ## Sources scanned
-RA-AMS 111/115, RA-BCN 133/137, RA-Antwerp 10, RA-Brussels 25/29, RA-Ghent 8 · Meetup ~127 (BCN 77, AMS/ANT/BRX 50) · Luma 40 (AMS 20, BCN 20) · Hipsy 60 (AMS, ANT, BRX) · Odessa 4 · EDA 1.
+RA-AMS 89, RA-BCN 121, RA-Antwerp 8, RA-Brussels 24, RA-Ghent 13 (full lists, not just the popular block) · Meetup ~170 · Luma 40 · Eventbrite BCN 15 · Hipsy 64 · Odessa 5 · EDA 1.
 
 ## Confirmed gaps & non-coverage
-No Tuesday Loods12 session listed on EDA's site this week. Barcelona wellness is thin: no ecstatic dance or breathwork found on Meetup or Luma, only one cacao circle. Brussels Meetup was dead (nothing above 8 attendees). Eventbrite, AllEvents and FB Events weren't swept. The memory files user_interests.md and project_event_board.md weren't found, so I scored against the protocol rubric only.
+Sun 6 and Tue 8 Dec are Spanish holidays, so BCN has a long weekend: expect thinner crowds and check Sunday sessions before going. Antwerp is quiet on RA, and Ecstatic Dance Antwerpen is next on 8 Dec. Odessa didn't list start times for some sessions, and EDA's Tuesday Loods12 wasn't listed. AllEvents, FB Events and Shotgun weren't checked.
 
 ## Board status
-City totals (this week): AMS 45, BCN 33, ANT 9, BRX 11, GENT 5, MECH 0
-By category: music 67, wellness 16, networking 20
+City totals (this week only): AMS 23, BCN 23, ANT 7, BRX 8, GENT 2, MECH 0
+By category: music 34, wellness 13, networking 16
