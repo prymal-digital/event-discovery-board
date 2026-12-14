@@ -1,59 +1,59 @@
-# Where to be this week — Mon 7–Sun 13 Dec 2026
+# Where to be this week — Mon 14–Sun 20 Dec 2026
 
-Saturday is stacked: Antwerp has the night of the month and Barcelona has the biggest crowd.
+Solstice week: Barcelona has the best line-up, Amsterdam the biggest crowds and the fullest conscious-dance calendar.
 
 ## The 5 picks
 
-**Sat 12 Dec, 23:00** — Ampere presents [a:rpia:r]: Raresh, Petre Inspirescu, Rhadoo *(Antwerp)* — Score 8.7
-RA Pick. It's the last all-night RPR session, a decade-long tradition ending in Antwerp. [Source ↗](https://ra.co/events/2556653)
+**Sun 20 Dec, 12:00** — Loud-Contact x Trip Xmas: Villalobos, Nicolas Lutz, Dyed Soundorom, Tania Vulcano *(Barcelona)* — Score 8.6
+Best line-up anywhere this week; 415 going to WOLF. [Source ↗](https://ra.co/events/2589534)
 
-**Sat 12 Dec** — SOUNDIT Plaza: Jeff Mills, Surgeon, Nørbak (live) *(Barcelona)* — Score 8.5
-3,600 going in the old bullring. [Source ↗](https://ra.co/events/2480247)
+**Sat 19 Dec, 14:00** — Âme DJ (all day long) *(Amsterdam)* — Score 8.3
+565 going to Het Sieraad. It's the Amsterdam event of the week. [Source ↗](https://ra.co/events/2560714)
 
-**Sat 12 Dec** — Vault Sessions × BASSIANI WKNDR *(Amsterdam)* — Score 8.5
-RA Pick: Tbilisi's Bassiani takes over RADION. [Source ↗](https://ra.co/events/2548522)
+**Fri 18 Dec, 23:00** — Traum Nacht: Om Unit *(Antwerp)* — Score 8.5
+The only RA Pick in Belgium this week. [Source ↗](https://ra.co/events/2569788)
 
-**Fri 11 Dec** — DEEP MEDi 20 Years: Goth-Trad, Von D, Felixculpah *(Antwerp)* — Score 8.5
-RA Pick: twenty years of sound-system culture at Ampere. [Source ↗](https://ra.co/events/2571435)
+**Fri 18 Dec, 19:30** — EDA Winter Gathering, Toekomstmuziek *(Amsterdam)* — Score 8.3
+EDA's big sober winter special, 19:30–01:00. [Source ↗](https://hipsy.nl/event/247856-eda-winter-gathering-toekomstmuziek)
 
-**Sat 12 Dec** — Herrensauna *(Amsterdam)* — Score 8.5
-RA Pick at Lofi, on the same night as Bassiani. Pick one; Herrensauna is the tighter room. [Source ↗](https://ra.co/events/2557026)
+**Sat 19 Dec, 18:00** — NATARAJ RAVE at KAAP *(Amsterdam)* — Score 8.2
+A free-dance rave with shared dinner, the closest thing to Wildflow on the board. [Source ↗](https://hipsy.nl/event/246093-nataraj-rave-kaap-amsterdam)
 
 ## Don't miss if you're in...
 
 **Barcelona**
-- Thu Ben Klock at Les Enfants (8.0) · Fri ÀNIMS at INPUT, 444 going (8.0) · Sat SWING at INPUT (8.0) · Sat TARDEIG ELECTRÒNIC × Chica Club, daytime classics (8.0) · Sat Sonja Moonear (7.8)
-- Mon AI Engineers BCN (7.5) · Fri Le Wagon AI demo day (7.3) · Thu founder-led sales session (7.2) · Sat Founders Running Club (7.2)
+- Sat SOUNDIT closing with Boys Noize, 581 going (8.2) · Sat SUW 10 years, Mammarella, free till 01:30 (8.0) · Sat Prism × Rene Wise at INPUT (8.0) · Fri Magnetic People at INPUT (8.0) · Fri Toy Tonics at La Paloma (8.0)
+- Mon AI Engineers BCN (7.5) · Wed SIA Angels & Beers (7.2) · Tue/Fri Barcelona Entrepreneurs (7.2/7.0) · Sat yoga + breathwork by the sea (7.2)
 
 **Amsterdam**
-- Sat Winter of Love, Thuishaven (8.3) · Sat Sven Väth 3hr, Lofi (8.0) · Sat Motion, Het Sieraad (8.0) · Fri VBX × Automatic, Shelter (8.0) · Sat ANTS, Hemkade (8.0)
-- Fri Cacao Ecstatic, Odessa (8.0) · Sun EDA @ TOS + workshop (8.0) · Tue Ecstatic Dance Kaap (7.6) · Tue AI Professionals networking, 94 going (7.6) · Thu Applied AI Engineering (7.6)
-
-**Antwerp**
-- Tue Ecstatic Dance Antwerpen, Inner Echoes (7.8) · Fri Club Vaag × Nikolina (7.0)
+- Fri Dennis Quin b2b Job de Jong, Shelter, 421 going (8.0) · Fri domi, Yellow House (8.0) · Sat Winterbloesem, Lofi (8.0) · Fri Antal & Hunee all night, sold out (7.8) · Sun Mall Grab at Thuishaven (7.5)
+- Fri Odessa Cacao Ecstatic (7.8) · Sun EDA @ TOS with Liza (7.8) · Sat Odessa Ecstatic Journey (7.4) · Sat Winter Cocoon solstice cacao ritual (7.3)
 
 **Brussels**
-- Sat Siblings, Lioncity, 245 going (8.0) · Fri C12 with Freddy K (7.0) · Fri/Sat Fuse (7.0)
+- Fri BAILE TRAMA, La Fabriek, 216 going (8.0) · Sat Blawan/Speedy J/Ivkovic at Fuse (7.6) · Fri Weval + Ross From Friends at Fuse (7.5)
+- Sun end-of-year breathwork, Saint-Gilles (7.4) · Sat Ecstatic Dance Brussels (7.3) · Thu Data Minded AI hackathon (7.2)
 
 **Ghent**
-- Fri Primal Instinct × Kompass (7.0) · Sat FUNKE 10 years (7.2)
+- Fri Adam Beyer & Kevin de Vries at Kompass (7.5) · Fri Skream at Wintercircus (7.2)
+
+**Antwerp**
+- Sat Yves Deruyter at Vaag (7.0) · Sat Founders Running Club (7.0) · Tue breath circle (7.0)
 
 ## Hidden gems
-- **Thu JUXTA at INPUT, Barcelona (8.2):** "where fitness meets club culture." It's PRYMAL Fridays' thesis, live. Take notes.
-- **Sun Afternoon Rave embodiment practice, Amsterdam (8.0):** a sober daytime rave, the closest thing to BCR on the board.
-- **Sat Thunderwadde?, Kinky Star Ghent (8.5):** RA Pick, free, high-BPM.
-- **Sat Music Saves The Day: daytime boogie with Volcov, Brussels (7.6)**
-- **Sat Traum Nacht: DJ Stingray 313, Antwerp (7.6)** · **Fri Salon Salon listening + potluck, Amsterdam (7.5)**
+- **Sat 10AM Club, Yellow House (8.0):** a morning rave with 209 going. This is BCR's thesis in Amsterdam, so go and take notes.
+- **Sat Tardeig Electrònic classics at Chica Club, BCN (8.0):** daytime classics again, and a crowd again.
+- **Fri Boccaccio new beat history talk, Music Mania Ghent (7.0)**
+- **Tue Growth Lab science-of-consciousness talk, BCN (7.0)** · **Fri gong bath + supper, AMS (7.2)**
 
 ## What I skipped
-PRISM Hard and John Doe hard-techno raves (big, but off-brand), Supperclub and Sissi's commercial nights, "microdosed" breathwork ceremonies, and Meetup "make money with AI" funnels posing as networking.
+Supperclub/Sissi's commercial nights (300+ going, off-brand), Boiler tech-house, RAVING CHARLIE hard techno, microdosing and truffle ceremonies, and online "AI for income" Meetup funnels.
 
 ## Sources scanned
-RA-AMS Fri+Sat (~34 linked events), RA-BCN Mon–Sat (~90), RA-Antwerp 9, RA-Brussels ~30, RA-Ghent 8 · Meetup ~145 (BCN, AMS, ANT, BRX) · Hipsy 320 (AMS 217, ANT 75, BRX 28) · Odessa 5 · EDA 1.
+RA-Antwerp 5, RA-Brussels ~35, RA-Ghent 10, RA-AMS Mon–Sun (~90, day-by-day Fri/Sat/Sun), RA-BCN Mon–Sun (~110, day-by-day Fri/Sat/Sun) · Meetup ~45 (BCN tech + wellness, AMS AI, BRX, ANT) · Hipsy ~330 (AMS 120, ANT 120, BRX 91) · Odessa 5 · EDA 3 · Luma BCN/AMS (front page only).
 
 ## Confirmed gaps & non-coverage
-RA bot-checked the scan repeatedly, so **AMS Mon–Thu + Sun and BCN Sun were not scanned** on RA. Check those yourself if you're in town. Luma and Eventbrite wouldn't load in the browser this week, so BCN tech coverage is Meetup-only. Tue 8 Dec is a Spanish holiday: confirm Barcelona Entrepreneurs runs. EDA has no Tuesday Loods12 listed, so Kaap covers that slot. AllEvents, FB Events and Shotgun weren't checked.
+Luma blocked link extraction this week, so the AMS **Claude Meetup for Startups (today, TAG Amsterdam)** isn't on the board. Find it on luma.com/amsterdam. RA page 2 checked only for AMS Fri and Brussels (small rooms). Not checked: Eventbrite, Conscious Club, AllEvents, FB Events, Shotgun. Antwerp's Tuesday Ecstatic Dance (Inner Echoes) wasn't listed on Hipsy, so check before going.
 
 ## Board status
-City totals (this week only): AMS 28, BCN 21, ANT 6, BRX 6, GENT 4, MECH 0
-By category: music 35, wellness 14, networking 15, community 1
+City totals (this week only): AMS 25, BCN 18, BRX 9, ANT 4, GENT 4, MECH 0
+By category: music 31, wellness 18, networking 9, community 2
